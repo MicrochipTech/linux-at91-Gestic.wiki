@@ -77,7 +77,8 @@ The driver can be configured using device tree.
 	pinctrl-0 = <&pinctrl_mgc31x0_irq>;
 };
 ```
-The I2C address used for the MGC3140 is ```0x42```.  
+The I2C address used for the MGC3140 is ```0x42```. 
+i2c1 is used on the SAMA5D3 Xplained board running at a rate of 100kHZ.
 
 ## **Interrupt Configuration**
 
