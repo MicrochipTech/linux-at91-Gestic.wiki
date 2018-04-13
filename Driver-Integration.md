@@ -21,3 +21,27 @@ The individual driver file can be found in the tagged release:
 [https://github.com/MicrochipTech/linux-at91-Gestic/raw/gestic_v4.9-20180413/drivers/input/touchscreen/mchp_3d_i2c.c](https://github.com/MicrochipTech/linux-at91-Gestic/raw/gestic_v4.9-20180413/drivers/input/touchscreen/mchp_3d_i2c.c)
 
 This file should be placed in the equivalent directory of your kernel tree, replacing any existing versions.
+
+## **Kconfig**
+
+Modifications to the Kconfig located in the /drivers/input/touchscreen will ensure, that during the configuration of the kernel, the Gestic 3D driver will be available as an option to be compiled.  
+
+Below is added to the Kconfig file:
+
+   config TOUCHSCREEN_MCHP_3D_I2C
+	   tristate "Microchip 3D I2C controller"
+	   depends on I2C
+	   help
+	   Say Y here if you have a Microchip 31x0 I2C Controller and 
+	   want to enable support
+
+	    To compile this driver as a module, choose M here: the
+	    module will be called mchp_3d_i2c.
+
+## **Makefile**
+
+The following change to the Makefile was added:
+
+   obj-$(CONFIG_TOUCHSCREEN_MCHP_3D_I2C)	+= mchp_3d_i2c.o
+
+This will ensure that the driver will be included in the build.
