@@ -38,7 +38,6 @@ Below is added to the Kconfig file:
 	    To compile this driver as a module, choose M here: the
 	    module will be called mchp_3d_i2c.
 ```
-
 ## **Makefile**
 
 The following change to the Makefile was added:
@@ -47,4 +46,21 @@ The following change to the Makefile was added:
 ```
 This will ensure that the driver will be included in the build.
 
-*Merging driver changes using git*
+## *Merging driver changes using git*
+
+If you are using the exact version as a branch or tag, changes from our repository can be merged into your kernel tree using git.
+
+To add the remote configuration while in a local repository:
+
+```
+   git remote add gestic-3d https://github.com/MicrochipTech/linux-at91-Gestic.git
+```
+To merge changes:
+
+```
+   git fetch gestic-3d --tags
+   git merge <tag>
+```
+Example <tag> = gestic_v4.9-20180413
+
+
