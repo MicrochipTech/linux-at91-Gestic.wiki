@@ -61,6 +61,8 @@ To merge changes:
    git fetch gestic-3d --tags
    git merge <tag>
 ```
-Example <tag> = gestic_v4.9-20180413
+Example tag = gestic_v4.9-20180413
 
+# **Platform Data**
 
+The driver can be configured using device tree.
