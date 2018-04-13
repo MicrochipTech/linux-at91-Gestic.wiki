@@ -28,7 +28,8 @@ Modifications to the Kconfig located in the /drivers/input/touchscreen will ensu
 
 Below is added to the Kconfig file:
 
-   config TOUCHSCREEN_MCHP_3D_I2C
+... 
+config TOUCHSCREEN_MCHP_3D_I2C
 	   tristate "Microchip 3D I2C controller"
 	   depends on I2C
 	   help
@@ -37,7 +38,7 @@ Below is added to the Kconfig file:
 
 	    To compile this driver as a module, choose M here: the
 	    module will be called mchp_3d_i2c.
-
+...
 ## **Makefile**
 
 The following change to the Makefile was added:
