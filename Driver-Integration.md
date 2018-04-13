@@ -63,7 +63,7 @@ To merge changes:
 ```
 Example tag = gestic_v4.9-20180413
 
-# **Platform Data**
+## **Platform Data**
 
 The driver can be configured using device tree.
 
