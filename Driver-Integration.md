@@ -8,3 +8,8 @@ The reference driver is available from github, at this URL:
 
 [https://github.com/MicrochipTech/linux-at91-Gestic](https://github.com/MicrochipTech/linux-at91-Gestic)
 
+Each individual tested release is given a tag.  The initial release is tagged gestic-v4.9-20180413 which would be a driver for Linux 4.9, tested on the 13th of April.  
+
+The commits to the release can be seen at:
+
+https://github.com/MicrochipTech/linux-at91-Gestic/commits/gestic_v4.9-20180413
