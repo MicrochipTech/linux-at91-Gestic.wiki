@@ -84,4 +84,11 @@ i2c1 is used on the SAMA5D3 Xplained board running at a rate of 100kHZ.
 
 The GPIO used for the interrupt is PE10 on the expansion header of the SAMA5D3 Xplained board.  The interrupt is configured for ```IRQF_TRIGGER_LOW``` for the chip TS line.  
 
+```
+    pinctrl_mgc31x0_irq: mgc31x0_irq {
+	atmel,pins =
+	<AT91_PIOE 10 AT91_PERIPH_GPIO AT91_PINCTRL_PULL_UP_DEGLITCH>;
+```
+
+
  
