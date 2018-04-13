@@ -14,7 +14,7 @@ Many parameters in the MGC3140 require tuning before gestures and other events c
 ## **Runtime Parameters**
 
 After the parameterization of the MGC3140, the sensor data outputs are enabled for certain types of data.
-In this case, the example driver is enabling the Gesture Data and AirWheel data.
+The MGC3140 allows some features to be enable in runtime.  Using the _MSG_ID_ (0xA2) and the _Set_RUNTIME_PARAMETER_ID_ (0xA0) to enable the Gesture and AirWheel data. (0x0a).
 
 ```
 setGestIDFlags_Enable[16] = { 0x10, 0x00, 0x00, 0xA2, 0xA0, 0x00, 0x00, 0x00, 0x0a, 0x00, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0xFF };
