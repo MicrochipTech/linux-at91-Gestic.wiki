@@ -13,3 +13,9 @@ Each individual tested release is given a tag.  The initial release is tagged ge
 The commits to the release can be seen at:
 
 https://github.com/MicrochipTech/linux-at91-Gestic/commits/gestic_v4.9-20180413
+
+## **Importing driver into tree**
+
+The individual driver file can 
+https://github.com/MicrochipTech/linux-at91-Gestic/blob/master/drivers/input/touchscreen/mchp_3d_i2c.c
+
