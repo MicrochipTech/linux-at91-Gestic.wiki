@@ -19,3 +19,5 @@ https://github.com/MicrochipTech/linux-at91-Gestic/commits/gestic_v4.9-20180413
 The individual driver file can be found in the tagged release:
 
 [https://github.com/MicrochipTech/linux-at91-Gestic/raw/gestic_v4.9-20180413/drivers/input/touchscreen/mchp_3d_i2c.c](https://github.com/MicrochipTech/linux-at91-Gestic/raw/gestic_v4.9-20180413/drivers/input/touchscreen/mchp_3d_i2c.c)
+
+This file should be placed in the equivalent directory of your kernel tree, replacing any existing versions.
