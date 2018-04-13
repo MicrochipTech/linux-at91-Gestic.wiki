@@ -66,3 +66,17 @@ Example tag = gestic_v4.9-20180413
 # **Platform Data**
 
 The driver can be configured using device tree.
+
+```
+     mchp_3d_i2c@42 {
+	compatible = "microchip,mchp_3d_i2c";
+	reg = <0x42>;
+	interrupt-parent = <&pioE>;
+	interrupts = <10 0x2>;	/* Falling Edge ?? */
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_mgc31x0_irq>;
+};
+```
+The I2C address used for the MGC3140 is ```0x42```.  The GPIO used for the interrupt was PE10 on the expansion header of the SAMA5D3 Xplained board.  The interrupt was configured for falling edge triggered.
+The Gestic chip was used on i2c1.
+ 
