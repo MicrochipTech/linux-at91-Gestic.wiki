@@ -9,7 +9,14 @@ The link to the User's Guide for the Aurea Graphical User Interface tool is:
 
 [Aurea Graphical User Interface User's Guide](http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en560897)
 
-Many parameters in the MGC3140 require tuning before gestures and other events can be reliably handled by the Linux driver.  Most notably are the threshold settings for recognizing flick gestures.  If these settings are not correctly tuned, the device could generate false messages and unwanted interrupts to the Host. 
+Many parameters in the MGC3140 require tuning before gestures and other events can be reliably handled by the Linux driver.  Most notably are the threshold settings for recognizing flick gestures.  If these settings are not correctly tuned, the device could generate false messages and unwanted interrupts to the Host.
 
+## **Runtime Parameters**
 
+After the parameterization of the MGC3140, the sensor data outputs are enabled for certain types of data.
+In this case, the example driver is enabling the Gesture Data and AirWheel data.
+
+```
+setGestIDFlags_Enable[16] = { 0x10, 0x00, 0x00, 0xA2, 0xA0, 0x00, 0x00, 0x00, 0x0a, 0x00, 0x00, 0x00, 0xFF, 0xFF, 0xFF, 0xFF };
+```
  
