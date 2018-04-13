@@ -46,7 +46,7 @@ The following change to the Makefile was added:
 ```
 This will ensure that the driver will be included in the build.
 
-## *Merging driver changes using git*
+## **Merging driver changes using git**
 
 If you are using the exact version as a branch or tag, changes from our repository can be merged into your kernel tree using git.
 
