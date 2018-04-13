@@ -27,9 +27,8 @@ This file should be placed in the equivalent directory of your kernel tree, repl
 Modifications to the Kconfig located in the /drivers/input/touchscreen will ensure, that during the configuration of the kernel, the Gestic 3D driver will be available as an option to be compiled.  
 
 Below is added to the Kconfig file:
-
-... 
-config TOUCHSCREEN_MCHP_3D_I2C
+```
+   config TOUCHSCREEN_MCHP_3D_I2C
 	   tristate "Microchip 3D I2C controller"
 	   depends on I2C
 	   help
@@ -38,11 +37,14 @@ config TOUCHSCREEN_MCHP_3D_I2C
 
 	    To compile this driver as a module, choose M here: the
 	    module will be called mchp_3d_i2c.
-...
+```
+
 ## **Makefile**
 
 The following change to the Makefile was added:
-
+```
    obj-$(CONFIG_TOUCHSCREEN_MCHP_3D_I2C)	+= mchp_3d_i2c.o
-
+```
 This will ensure that the driver will be included in the build.
+
+*Merging driver changes using git*
