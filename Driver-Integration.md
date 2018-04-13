@@ -81,6 +81,6 @@ The I2C address used for the MGC3140 is ```0x42```.
 
 ## **Interrupt Configuration**
 
-The GPIO used for the interrupt is PE10 on the expansion header of the SAMA5D3 Xplained board.  The interrupt is configured for ```IRQF_TRIGGER_LOW``` for chip TS line.  
+The GPIO used for the interrupt is PE10 on the expansion header of the SAMA5D3 Xplained board.  The interrupt is configured for ```IRQF_TRIGGER_LOW``` for the chip TS line.  
 
  
