@@ -14,3 +14,5 @@ xx: slave address of device
 
 As the MGC3140 processes air gestures, interrupts are generated signaling a valid detection.  The messages are read by the Linux driver and parsed to determine the type of gestures being done.
 
+After parsing the message payload, the attributes created by the Linux driver are available to be read.
+
