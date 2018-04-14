@@ -2,3 +2,4 @@
 * [[Development]]
 * [[Driver Integration]]
 * [[Chip Configuration]]
+* [[Debug Interface]]
